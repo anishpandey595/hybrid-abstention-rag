@@ -1,0 +1,234 @@
+{
+  "dataset_name": "DU CS Department & Academic Helpdesk Knowledge Base",
+  "version": "1.0.0",
+  "documents": [
+    {
+      "doc_id": "DOC-ATT-01",
+      "title": "Minimum Semester Attendance Requirement",
+      "category": "attendance",
+      "content": "Undergraduate and postgraduate Computer Science students must maintain a minimum of 75% aggregate attendance across lectures, tutorials, and practical labs in each semester to be eligible for end-semester theory examinations. Students with attendance below 66.67% without approved medical or ECA condonation are detained from appearing in the affected papers."
+    },
+    {
+      "doc_id": "DOC-ATT-02",
+      "title": "Medical Attendance Relaxation Policy",
+      "category": "attendance",
+      "content": "A maximum medical relaxation of 8.33% (bringing the effective threshold from 75% down to 66.67%) may be granted by the Principal upon submission of a certified government hospital medical certificate and fitness certificate within 7 working days of resuming classes. Private clinic prescriptions without diagnostic discharge summaries are not accepted for attendance condonation."
+    },
+    {
+      "doc_id": "DOC-ATT-03",
+      "title": "ECA, NSS, and Sports Attendance Benefit",
+      "category": "attendance",
+      "content": "Students representing the college or university in recognized inter-college Sports, NCC, NSS camps, or Cultural ECA competitions receive attendance credit for missed classes up to 33% of total lectures held, provided prior written duty leave is signed by the Cultural Convener or Sports Director before the event."
+    },
+    {
+      "doc_id": "DOC-ATT-04",
+      "title": "Internal Assessment Attendance Weightage",
+      "category": "attendance",
+      "content": "Under the UGCF evaluation scheme, 5 marks out of 25 Internal Assessment (IA) marks are awarded strictly for regular class attendance: 67% to 70% earns 1 mark, 70.1% to 75% earns 2 marks, 75.1% to 80% earns 3 marks, 80.1% to 85% earns 4 marks, and above 85% earns full 5 marks."
+    },
+    {
+      "doc_id": "DOC-TT-01",
+      "title": "CS-301 Operating Systems Lecture and Lab Timetable",
+      "category": "timetable",
+      "content": "CS-301 Operating Systems theory lectures are scheduled on Monday, Wednesday, and Friday from 09:00 AM to 10:00 AM in Room CS-204. The mandatory 2-hour C/Linux Systems Lab for Batch A runs on Tuesday from 02:00 PM to 04:00 PM and for Batch B on Thursday from 02:00 PM to 04:00 PM in Lab-1."
+    },
+    {
+      "doc_id": "DOC-TT-02",
+      "title": "CS-302 Database Management Systems Timetable",
+      "category": "timetable",
+      "content": "CS-302 Database Management Systems (DBMS) lectures take place on Tuesday and Thursday from 10:00 AM to 11:30 AM in Room CS-201, with a weekly tutorial on Friday from 11:30 AM to 12:30 PM. SQL and PostgreSQL practical sessions run in Lab-2 on Monday from 02:00 PM to 04:00 PM."
+    },
+    {
+      "doc_id": "DOC-TT-03",
+      "title": "CS-303 Computer Networks Schedule",
+      "category": "timetable",
+      "content": "CS-303 Computer Networks classes are held Monday, Wednesday, and Thursday from 11:30 AM to 12:30 PM in Room CS-108. Packet Tracer and socket programming labs take place on Wednesday from 02:00 PM to 04:00 PM in the Networking Lab (Block B, First Floor)."
+    },
+    {
+      "doc_id": "DOC-TT-04",
+      "title": "CS-304 Design and Analysis of Algorithms Timetable",
+      "category": "timetable",
+      "content": "CS-304 Design and Analysis of Algorithms lectures are scheduled Tuesday, Wednesday, and Friday from 10:00 AM to 11:00 AM in Room CS-204. Competitive coding and algorithm analysis tutorials are held on Thursday from 09:00 AM to 10:00 AM in Tutorial Room T-3."
+    },
+    {
+      "doc_id": "DOC-TT-05",
+      "title": "CS-401 Machine Learning Elective Schedule",
+      "category": "timetable",
+      "content": "CS-401 Machine Learning (Discipline Specific Elective) runs on Monday and Tuesday from 01:00 PM to 02:30 PM in Seminar Hall S-1, plus a Python scikit-learn and PyTorch lab on Friday from 02:00 PM to 04:00 PM in AI Compute Lab-3."
+    },
+    {
+      "doc_id": "DOC-TT-06",
+      "title": "SEC, VAC, and AEC Common Slot Timetable",
+      "category": "timetable",
+      "content": "Skill Enhancement Courses (SEC) are scheduled exclusively in the afternoon slot on Tuesday and Thursday from 04:00 PM to 05:30 PM across departmental classrooms. Ability Enhancement Courses (AEC) and Value Addition Courses (VAC) run on Saturday mornings between 09:00 AM and 12:00 PM."
+    },
+    {
+      "doc_id": "DOC-EXM-01",
+      "title": "UGCF Grading, Passing Criteria, and Credit Distribution",
+      "category": "examinations",
+      "content": "Each core 4-credit CS course comprises 90 marks for the end-semester theory paper, 30 marks for Continuous Assessment (CA), 25 marks for Internal Assessment (IA), and 15 marks for viva or practical component where applicable, totaling 160 marks. Students must score at least 40% separately in theory and practical components to pass a paper."
+    },
+    {
+      "doc_id": "DOC-EXM-02",
+      "title": "Essential Repeat (ER) and Back Paper Rules",
+      "category": "examinations",
+      "content": "If a student fails to secure 40% in an end-semester exam or remains absent, the grade sheet records Essential Repeat (ER). Odd-semester ER papers can only be re-attempted in the subsequent odd semester, and even-semester ER papers in the subsequent even semester. Students are allowed a maximum span period of 6 years to complete a 3-year or 4-year undergraduate degree."
+    },
+    {
+      "doc_id": "DOC-EXM-03",
+      "title": "Answer Script Revaluation and Rechecking Procedure",
+      "category": "examinations",
+      "content": "Applications for revaluation or totaling rechecking must be submitted online through the Samarth Exam Portal within 15 calendar days from the declaration of semester results. The revaluation fee is INR 1000 per paper and the rechecking fee is INR 750 per paper; if marks increase by 5% or more, the revised score is updated automatically."
+    },
+    {
+      "doc_id": "DOC-EXM-04",
+      "title": "Examination Form, Admit Card, and Hall Ticket Rules",
+      "category": "examinations",
+      "content": "Students must fill out the semester examination form on the Samarth portal before the notified deadline with a base fee of INR 510 plus INR 200 per practical paper. Printed Admit Cards must be attested by the Head of Department or College Principal along with a valid college photo ID card before entering the examination hall."
+    },
+    {
+      "doc_id": "DOC-EXM-05",
+      "title": "Grade Improvement Examination Policy",
+      "category": "examinations",
+      "content": "A student who has passed a theory paper may apply for grade improvement only once, strictly in the immediately following corresponding semester. Internal Assessment and Continuous Assessment marks from the original attempt are carried forward unchanged and cannot be re-submitted for improvement."
+    },
+    {
+      "doc_id": "DOC-EXM-06",
+      "title": "Unfair Means (UFM) and Electronic Device Ban",
+      "category": "examinations",
+      "content": "Smartwatches, mobile phones, Bluetooth earbuds, and programmable calculators are strictly prohibited inside examination halls. Possession of unauthorized written material or electronic communication devices results in immediate confiscation of the answer script and referral to the University Examination Disciplinary Committee."
+    },
+    {
+      "doc_id": "DOC-CAL-01",
+      "title": "Academic Semester Calendar and Teaching Weeks",
+      "category": "academic_calendar",
+      "content": "The Odd Semester begins in August and concludes with theory examinations in December, followed by a two-week winter break. The Even Semester commences in January, includes mid-semester break in March, practical examinations in early May, and theory examinations from mid-May to early June."
+    },
+    {
+      "doc_id": "DOC-CAL-02",
+      "title": "Course Add-Drop and Elective Change Window",
+      "category": "academic_calendar",
+      "content": "Students may modify their Generic Elective (GE), SEC, or VAC choices within the first 10 working days of semester commencement by submitting an Elective Change Form counter-signed by the Departmental Timetable Coordinator. No elective switches are permitted after attendance registers are frozen in week 3."
+    },
+    {
+      "doc_id": "DOC-LIB-01",
+      "title": "Central Library Timings and Borrowing Quota",
+      "category": "library",
+      "content": "The Central Library operates Monday through Saturday from 08:30 AM to 08:00 PM, and remains open until 10:00 PM during examination preparation months (May and December). Undergraduate students can borrow up to 4 textbooks simultaneously for 14 days, while final-year honors students may borrow up to 6 books."
+    },
+    {
+      "doc_id": "DOC-LIB-02",
+      "title": "Library Overdue Fines and Lost Book Replacement",
+      "category": "library",
+      "content": "Late return of borrowed textbooks incurs an overdue fine of INR 2 per book per day for the first 15 days and INR 5 per day thereafter. If a book is lost or damaged, the student must replace it with the latest edition of the exact title or pay 1.5 times the current catalog price plus a INR 100 processing fee."
+    },
+    {
+      "doc_id": "DOC-LIB-03",
+      "title": "Remote E-Library, IEEE Xplore, and ACM Access",
+      "category": "library",
+      "content": "Students and faculty can access IEEE Xplore, ACM Digital Library, SpringerLink, and JSTOR off-campus by logging into the University RemoteXs portal using their institutional email credentials. Simultaneous bulk PDF scraping using automated scripts is prohibited and triggers automatic account suspension."
+    },
+    {
+      "doc_id": "DOC-LAB-01",
+      "title": "Computer Science Lab Access and Linux Workstations",
+      "category": "facilities",
+      "content": "CS Labs 1, 2, and 3 are equipped with dual-boot Ubuntu 24.04 LTS and Windows workstations and remain open from 09:00 AM to 05:30 PM on all working days. Students must log in with their assigned LDAP student ID; personal USB drives must be scanned at the lab attendant desk before mounting."
+    },
+    {
+      "doc_id": "DOC-LAB-02",
+      "title": "Departmental GPU Compute Node Booking Policy",
+      "category": "facilities",
+      "content": "Final-year students working on approved AI or Machine Learning capstone projects may request quota on the departmental NVIDIA workstation node by submitting a signed faculty supervisor endorsement form. Individual SLURM jobs are capped at 6 hours runtime and 24 GB VRAM to ensure fair multi-team scheduling."
+    },
+    {
+      "doc_id": "DOC-SCH-01",
+      "title": "Merit-cum-Means Tuition Fee Waiver Scheme",
+      "category": "scholarships",
+      "content": "Students from families with annual gross household income below INR 4,00,000 and no active Essential Repeat (ER) backlogs are eligible to apply for a 50% to 100% tuition fee waiver under the College Merit-cum-Means Financial Assistance Scheme. Applications open every October with income certificates issued by a Tehsildar or SDM."
+    },
+    {
+      "doc_id": "DOC-SCH-02",
+      "title": "National Scholarship Portal (NSP) Verification Rules",
+      "category": "scholarships",
+      "content": "Applicants for Central Sector and Post-Matric Scholarships on the National Scholarship Portal (NSP) must upload their verified bonafide student certificate, previous year mark sheet with at least 60% marks, and Aadhaar-seeded bank passbook before November 30 for institutional nodal verification."
+    },
+    {
+      "doc_id": "DOC-SCH-03",
+      "title": "Student Aid Fund and Emergency Book Grant",
+      "category": "scholarships",
+      "content": "The College Student Aid Fund provides one-time grants ranging from INR 3,000 to INR 8,000 for textbooks, exam fees, or assistive hardware to economically disadvantaged students. Applications are reviewed by the Bursar Committee twice a year in September and February."
+    },
+    {
+      "doc_id": "DOC-ADM-01",
+      "title": "Bonafide Certificate and Official Transcript Turnaround",
+      "category": "administration",
+      "content": "Requests for Bonafide Certificates, Fee Structure Letters, and Character Certificates are processed online through the Student Admin Portal within 3 working days at zero fee. Sealed Official Academic Transcripts for higher education applications take 7 working days and cost INR 500 for the first copy plus INR 100 per extra copy."
+    },
+    {
+      "doc_id": "DOC-ADM-02",
+      "title": "Duplicate College ID Card Issuance",
+      "category": "administration",
+      "content": "If a student loses their college smart ID card, they must submit an online lost-property NCR report and pay a duplicate card fee of INR 200 at the Accounts Counter. A replacement card is issued within 5 working days upon verification by the Administrative Officer."
+    },
+    {
+      "doc_id": "DOC-ADM-03",
+      "title": "Migration Certificate and Degree Clearance",
+      "category": "administration",
+      "content": "Graduating students require No-Dues clearance from the Central Library, CS Department Labs, Hostel, and Accounts Office before applying for a Provisional Certificate or University Migration Certificate. Migration certificates are issued digitally via DigiLocker and the University Examination Portal within 10 working days of fee payment."
+    },
+    {
+      "doc_id": "DOC-ADM-04",
+      "title": "Mandatory Anti-Ragging Undertaking Policy",
+      "category": "administration",
+      "content": "Every returning and newly admitted student must submit the annual UGC online Anti-Ragging Affidavit at antiragging.in and upload the generated reference ID to the college ERP before semester registration is finalized. Failure to submit the undertaking blocks admit card generation."
+    },
+    {
+      "doc_id": "DOC-PLC-01",
+      "title": "Summer Internship No Objection Certificate (NOC) Rules",
+      "category": "placements",
+      "content": "Second-year and third-year CS students requesting a No Objection Certificate (NOC) for summer internships during May-July must submit the company offer email and duration details to the Training and Placement Cell at least 5 working days prior to joining. Semester-time full-time internships are permitted only in the 8th semester under NEP research/industry track approval."
+    },
+    {
+      "doc_id": "DOC-PLC-02",
+      "title": "Campus Placement Eligibility and One-Offer Policy",
+      "category": "placements",
+      "content": "Students with a cumulative CGPA of 6.5 or higher and zero active backlogs are eligible to register with the Training and Placement Cell. Once a student accepts a full-time job offer via campus drives, they may sit for at most one dream-tier upgrade offer paying at least 1.5 times the accepted CTC."
+    },
+    {
+      "doc_id": "DOC-CUR-01",
+      "title": "SWAYAM and NPTEL MOOC Credit Transfer Policy",
+      "category": "curriculum",
+      "content": "Students may earn up to 20% of their semester credits through approved SWAYAM or NPTEL online courses listed in the Academic Bank of Credits (ABC) portal, provided they register before the add-drop deadline and submit the proctored NPTEL exam pass certificate."
+    },
+    {
+      "doc_id": "DOC-CUR-02",
+      "title": "Final-Year B.Sc. / B.Tech. Capstone Project Guidelines",
+      "category": "curriculum",
+      "content": "Final-year CS capstone project teams may consist of 1 to 3 students working under a designated departmental faculty mentor. Teams must submit a problem synopsis in Week 3, pass a mid-semester architecture review in Week 8, and deliver reproducible source code plus a 25-page IEEE-format report prior to the external viva."
+    },
+    {
+      "doc_id": "DOC-HOS-01",
+      "title": "Hostel Admission Merit List and Curfew Rules",
+      "category": "hostel",
+      "content": "On-campus hostel seats are allotted purely on outstation distance and previous academic CGPA merit; local NCR residents within 25 km are not eligible for hostel accommodation. Residents must record biometric entry by 10:00 PM on weekdays and 10:30 PM on weekends unless prior night-out permission is approved by the Warden."
+    },
+    {
+      "doc_id": "DOC-IT-01",
+      "title": "Campus Wi-Fi Eduroam and Institutional Email Support",
+      "category": "it_support",
+      "content": "Students receive free campus Wi-Fi access over the University Eduroam SSID for up to 2 registered MAC devices using their institutional email credentials. Password resets and MAC binding issues are resolved by emailing the IT Helpdesk or visiting Ground Floor Server Room-02 between 10:00 AM and 04:00 PM."
+    },
+    {
+      "doc_id": "DOC-EXM-07",
+      "title": "SGPA to Percentage Conversion Formula",
+      "category": "examinations",
+      "content": "For University of Delhi CBCS and UGCF transcripts, the official conversion formula from Cumulative Grade Point Average (CGPA) to equivalent percentage is CGPA multiplied by 9.5 (for CBCS 2015-2021 batches) or CGPA multiplied by 10.0 as specified on the respective UGCF NEP degree transcript back-sheet."
+    },
+    {
+      "doc_id": "DOC-ATT-05",
+      "title": "Mid-Semester Practical and Internal Assessment Reschedule",
+      "category": "attendance",
+      "content": "If a student misses an announced Internal Assessment class test due to hospitalization or university-level tournament duty, a single makeup assessment is conducted in Week 12 by the course instructor upon producing the Principal-approved medical or duty slip."
+    }
+  ]
+}

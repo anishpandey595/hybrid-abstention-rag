@@ -1,0 +1,66 @@
+name: CI — Pytest & Docker Smoke Test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  pytest:
+    name: Run Pytest Suite (Python 3.11)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run full pytest suite
+        run: pytest -v
+
+      - name: Verify benchmark script execution
+        run: python eval/run_benchmark.py
+
+  docker-smoke:
+    name: Docker Build & Container Health Check
+    runs-on: ubuntu-latest
+    needs: pytest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build production Docker image (with faiss-cpu)
+        run: docker build -t hybrid-abstention-rag:ci .
+
+      - name: Start container on port 7860 and verify /health & /query
+        run: |
+          docker run -d --name rag-ci -p 7860:7860 hybrid-abstention-rag:ci
+          trap "docker logs rag-ci || true; docker rm -f rag-ci || true" EXIT
+
+          for i in $(seq 1 20); do
+            if curl -fsS http://127.0.0.1:7860/health; then
+              echo ""
+              break
+            fi
+            sleep 1
+          done
+
+          HEALTH_JSON=$(curl -fsS http://127.0.0.1:7860/health)
+          echo "Health response: $HEALTH_JSON"
+          echo "$HEALTH_JSON" | python -c "import json, sys; d=json.load(sys.stdin); assert d['status']=='ok'; assert d['vector_engine']=='faiss'; assert d['documents_indexed']>=35"
+
+          QUERY_JSON=$(curl -fsS -X POST http://127.0.0.1:7860/query \
+            -H "Content-Type: application/json" \
+            -d '{"query":"What is the minimum attendance requirement for semester exams?"}')
+          echo "Query response: $QUERY_JSON"
+          echo "$QUERY_JSON" | python -c "import json, sys; d=json.load(sys.stdin); assert d['decision']=='ANSWERED'; assert d['abstained'] is False"
