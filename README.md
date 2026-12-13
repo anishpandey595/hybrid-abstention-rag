@@ -1,10 +1,15 @@
 # Hybrid Abstention RAG
 
 [![CI — Pytest & Docker Smoke Test](https://github.com/anishpandey595/hybrid-abstention-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/anishpandey595/hybrid-abstention-rag/actions/workflows/ci.yml)
+[![Live API](https://img.shields.io/badge/Live_Demo-Render_Docker-10B981?style=flat-square&logo=render&logoColor=white)](https://hybrid-abstention-rag.onrender.com)
+[![Swagger Docs](https://img.shields.io/badge/Swagger_Docs-%2Fdocs-38BDF8?style=flat-square&logo=fastapi&logoColor=white)](https://hybrid-abstention-rag.onrender.com/docs)
 ![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.115%2B-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Docker HF Spaces](https://img.shields.io/badge/Docker-HF%20Spaces%20Ready-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Tests](https://img.shields.io/badge/Pytest-162%20Passing-10B981?style=flat-square)
+
+> **Live Deployment:** **[Live Demo (Web UI)](https://hybrid-abstention-rag.onrender.com)** · **[Swagger API Docs (`/docs`)](https://hybrid-abstention-rag.onrender.com/docs)** · **[Health Check (`/health`)](https://hybrid-abstention-rag.onrender.com/health)**  
+> *Note: Hosted on Render Free Tier — the first request after idle periods may take ~30 seconds to wake from cold start.*
 
 Production-grade **FastAPI Hybrid Retrieval-Augmented Generation (RAG)** service with a **Two-Layer Abstention Gate** that refuses to hallucinate on out-of-domain queries, ambiguous retrievals, ungrounded claims, and prompt-injection attacks.
 
