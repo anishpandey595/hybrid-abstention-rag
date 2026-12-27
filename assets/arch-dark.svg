@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="HYBRID ABSTENTION PIPELINE  ·  INJECTION CHECK → HYBRID SEARCH → 2-LAYER GATE">
+  <title>HYBRID ABSTENTION PIPELINE  ·  INJECTION CHECK → HYBRID SEARCH → 2-LAYER GATE</title>
+  <style>
+    @keyframes packetFlow {
+      from { stroke-dashoffset: 32; }
+      to { stroke-dashoffset: 0; }
+    }
+    .sig {
+      stroke-dasharray: 5 7;
+      animation: packetFlow 1.5s linear infinite;
+    }
+  </style>
+  <rect x="0" y="0" width="1200" height="240" fill="#0D1117" />
+  <rect x="10" y="10" width="1180" height="220" fill="#121212" stroke="#2E2C29" stroke-width="1" />
+  <text x="40" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="2" fill="#9A958C">HYBRID ABSTENTION PIPELINE  ·  INJECTION CHECK → HYBRID SEARCH → 2-LAYER GATE</text>
+  <line x1="40" y1="54" x2="1160" y2="54" stroke="#2E2C29" stroke-width="1" />
+  <rect x="40" y="68" width="254" height="114" rx="6" fill="#17181C" stroke="#C8B08A" stroke-width="1.1" />
+  <text x="56" y="94" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.6" fill="#C8B08A">01  PRE-GATE</text>
+  <text x="56" y="122" font-family="Georgia, Cambria, 'Times New Roman', serif" font-size="18" fill="#EAE6DF">Injection Filter</text>
+  <text x="56" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#9A958C">Blocks jailbreaks &amp; SQL</text>
+  <text x="56" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#767169">Stops prompt smuggling</text>
+  <line x1="294" y1="125" x2="322" y2="125" stroke="#C8B08A" stroke-width="1.6" class="sig" />
+  <polygon points="321,121 328,125 321,129" fill="#C8B08A" />
+  <rect x="328" y="68" width="254" height="114" rx="6" fill="#17181C" stroke="#3F3C37" stroke-width="1.1" />
+  <text x="344" y="94" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.6" fill="#C8B08A">02  HYBRID SEARCH</text>
+  <text x="344" y="122" font-family="Georgia, Cambria, 'Times New Roman', serif" font-size="18" fill="#EAE6DF">BM25 + FAISS</text>
+  <text x="344" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#9A958C">Lexical + dense vectors</text>
+  <text x="344" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#767169">RRF fusion &amp; reranker</text>
+  <line x1="582" y1="125" x2="610" y2="125" stroke="#C8B08A" stroke-width="1.6" class="sig" />
+  <polygon points="609,121 616,125 609,129" fill="#C8B08A" />
+  <rect x="616" y="68" width="254" height="114" rx="6" fill="#17181C" stroke="#3F3C37" stroke-width="1.1" />
+  <text x="632" y="94" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.6" fill="#C8B08A">03  ABSTENTION</text>
+  <text x="632" y="122" font-family="Georgia, Cambria, 'Times New Roman', serif" font-size="18" fill="#EAE6DF">2-Layer Gate</text>
+  <text x="632" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#9A958C">Confidence &amp; score gap</text>
+  <text x="632" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#767169">Numeric claim verifier</text>
+  <line x1="870" y1="125" x2="898" y2="125" stroke="#C8B08A" stroke-width="1.6" class="sig" />
+  <polygon points="897,121 904,125 897,129" fill="#C8B08A" />
+  <rect x="904" y="68" width="254" height="114" rx="6" fill="#17181C" stroke="#C8B08A" stroke-width="1.1" />
+  <text x="920" y="94" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.6" fill="#C8B08A">04  RESPONSE</text>
+  <text x="920" y="122" font-family="Georgia, Cambria, 'Times New Roman', serif" font-size="18" fill="#EAE6DF">Grounded Output</text>
+  <text x="920" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#9A958C">Cited extractive answer</text>
+  <text x="920" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#767169">Or clean honest refusal</text>
+  <text x="40" y="210" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.4" fill="#767169">app/retrieval/hybrid.py  ·  app/abstention/gate.py  ·  app/generation/responder.py</text>
+</svg>
